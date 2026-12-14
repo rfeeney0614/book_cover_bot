@@ -35,7 +35,7 @@ export async function deleteSupplementaryFile(bookId, fileId) {
   return del(`/api/books/${bookId}/delete_supplementary_file/${fileId}`);
 }
 
-export async function downloadSupplementaryFile(bookId, fileId) {
+export function downloadSupplementaryFile(bookId, fileId) {
   // Return the download URL - the browser will handle the download
   return `${API_BASE_URL}/api/books/${bookId}/download_supplementary_file/${fileId}`;
 }
